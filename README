@@ -1,0 +1,18 @@
+# DLP Attacks
+
+Educational implementations of generic algorithms for the discrete logarithm problem.
+
+This repository contains code developed as supporting material for the thesis:
+
+**Crittografia su Curve Ellittiche: Struttura Algebrica, Modelli, Pairing e Attacchi**
+
+## Contents
+
+- Baby-step giant-step
+- Pollard rho
+- Pohlig-Hellman
+- Basic finite group structures
+
+## Disclaimer
+
+This code is intended for educational and experimental purposes only.
